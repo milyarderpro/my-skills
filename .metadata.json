@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "entries": {
+    "i-have-adhd": {
+      "source": "github.com/ayghri/i-have-adhd/skills/i-have-adhd",
+      "type": "github-subdir",
+      "branch": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "installed_at": "2027-01-01T21:08:48.937049591+07:00",
+      "repo_url": "https://github.com/ayghri/i-have-adhd.git",
+      "subdir": "skills/i-have-adhd",
+      "version": "658a9d0",
+      "tree_hash": "e7eccf21fb5f410ad08e5ae2c04838b21530f0ba",
+      "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "file_hashes": {
+        "SKILL.md": "sha256:88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3",
+        "agents/gemini.toml": "sha256:e1a26c1b9f5772f8321f914407a0b1dfee47c20aa32fbb8c76e7b1d72a05f449",
+        "agents/openai.yaml": "sha256:2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f"
+      }
+    }
+  },
+  "source_baselines": [
+    {
+      "repo_url": "https://github.com/ayghri/i-have-adhd.git",
+      "branch": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "skills": [
+        "skills/i-have-adhd"
+      ]
+    }
+  ]
+}
